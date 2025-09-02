@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root{
+    --bodyLinearGradient : linear-gradient(45deg, #0a0a0a, #3a4452);
+    --calculatorBoxShadow : 0px 3px 15px rgba(113,115,119,0.5);
+    --inputBoxShadow : 0px 3px 15px rgba(84,84,84,0.1);
+    --primaryColor : #fff;
+    --buttonBoxShadow: -8px -8px 15px rgba(255,255,255,0.1);
+    --equalBtnBgColor : #fb7c14;
+    --operatorBtnColor: #6dee0a;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--bodyLinearGradient);
+}
+
+.calulator{
+    border: 1px solid #717377;
+    background: transparent;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+input{
+    width: 320px;
+    border: none;
+    padding: 24px;
+    text-align: right;
+    background: transparent;
+    color: var(--primaryColor);
+    box-shadow: var(--inputBoxShadow);
+    font-size: 40px;
+    cursor: pointer;
+}
+
+input::placeholder{
+    color: var(--primaryColor);
+}
+
+button{
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--primaryColor);
+    margin: 10px;
+    box-shadow: var(--buttonBoxShadow);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.equalBtn{
+    background-color: var(--equalBtnBgColor);
+}
+
+.operator{
+    color: var(--operatorBtnColor);
+}
